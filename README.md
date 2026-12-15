@@ -77,6 +77,7 @@ Utilizar para garantir uma única instância (ex: controle do pedido ou persist�
 
 ```bash
 git clone LINK_DO_REPOSITORIO
+<<<<<<< HEAD
 
 # Pastelaria do Zé — Sistema de Pedidos
 **Prática Orientada 01 — Engenharia Reversa e Análise de Design de Software**  
@@ -195,3 +196,5 @@ sistema-pedidos-eng-reversa/
 
 1. Clone o repositório e entre na pasta do projeto.
 2. Abra `frontend/index.html` com um servidor local (ex.: extensão **Live Server** no VS Code).
+=======
+>>>>>>> 228e463912cbd1e4fb7e053da977b302dc60276e
