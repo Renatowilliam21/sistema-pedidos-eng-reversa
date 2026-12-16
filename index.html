@@ -20,8 +20,9 @@
 
     <input type="number" id="qtd" placeholder="Quantidade">
 
-    <button onclick="adicionar()">Adicionar</button>
-    <button onclick="finalizar()">Finalizar Pedido</button>
+    <button id="btn-adicionar">Adicionar</button>
+    <button id="btn-remover">Remover Último</button>
+    <button id="btn-finalizar">Finalizar Pedido</button>
   </div>
 
   <div class="lista">
@@ -34,7 +35,16 @@
   </div>
 </div>
 
-<script src="script.js"></script>
+<script src="js/models/Produto.js"></script>
+<script src="js/models/ItemPedido.js"></script>
+<script src="js/models/Pedido.js"></script>
+<script src="js/factories/ProdutoFactory.js"></script>
+<script src="js/factories/PedidoFactory.js"></script>
+<script src="js/services/CalculadoraPedido.js"></script>
+<script src="js/repositories/PedidoRepository.js"></script>
+<script src="js/views/PedidoView.js"></script>
+<script src="js/controllers/PedidoController.js"></script>
+<script src="js/main.js"></script>
 
 </body>
 </html>
