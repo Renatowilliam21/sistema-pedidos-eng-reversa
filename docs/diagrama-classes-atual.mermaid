@@ -1,0 +1,38 @@
+classDiagram
+  direction LR
+  class IndexHtml {
+    <<interface>>
+    select produto
+    input qtd
+    botao Adicionar
+    botao Finalizar
+    lista de itens
+    total
+  }
+  class ScriptJs {
+    <<modulo procedural>>
+    -itens : Array
+    -total : Number
+    +adicionar() void
+    +atualizarLista() void
+    +salvarTotal() void
+    +finalizar() void
+    +limparTudo() void
+    +removerUltimo() void
+    +calcularTotal() Number
+  }
+  class Item {
+    <<objeto literal>>
+    +produto : String
+    +qtd : String
+    +subtotal : Number
+  }
+  class LocalStorage {
+    <<externo>>
+    total
+    ultimoPedido
+  }
+  IndexHtml ..> ScriptJs : onclick
+  ScriptJs o-- "0..*" Item
+  ScriptJs ..> IndexHtml : getElementById
+  ScriptJs ..> LocalStorage : setItem

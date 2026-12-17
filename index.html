@@ -11,17 +11,13 @@
   <h1>🍴 Sistema de Pedidos</h1>
 
   <div class="form">
-    <select id="produto">
-      <option value="pastel">Pastel</option>
-      <option value="caldo">Caldo</option>
-      <option value="refrigerante">Refrigerante</option>
-      <option value="suco">Suco</option>
-    </select>
+    <select id="produto"></select>
 
     <input type="number" id="qtd" placeholder="Quantidade">
 
-    <button onclick="adicionar()">Adicionar</button>
-    <button onclick="finalizar()">Finalizar Pedido</button>
+    <button id="btn-adicionar">Adicionar</button>
+    <button id="btn-remover">Remover Último</button>
+    <button id="btn-finalizar">Finalizar Pedido</button>
   </div>
 
   <div class="lista">
@@ -34,7 +30,16 @@
   </div>
 </div>
 
-<script src="script.js"></script>
+<!-- Ordem importa: modelos -> factory -> infra -> serviços -> interface -> app -->
+<script src="js/models/Produto.js"></script>
+<script src="js/models/ItemPedido.js"></script>
+<script src="js/models/Pedido.js"></script>
+<script src="js/factories/ProdutoFactory.js"></script>
+<script src="js/infra/Armazenamento.js"></script>
+<script src="js/services/CalculadoraPedido.js"></script>
+<script src="js/services/ControlePedido.js"></script>
+<script src="js/ui/PedidoView.js"></script>
+<script src="js/app.js"></script>
 
 </body>
 </html>
